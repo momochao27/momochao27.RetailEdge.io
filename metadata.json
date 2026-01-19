@@ -1,0 +1,7 @@
+{
+  "name": "RetailEdge Stock Monitor Hub",
+  "description": "A professional-grade dashboard for generating and managing retail stock monitoring scripts. Specifically designed for bypassing anti-bot headers and monitoring unreleased product URLs with real-time audio alerts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
